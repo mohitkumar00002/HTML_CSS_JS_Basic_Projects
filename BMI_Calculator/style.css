@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4CAF50, #A5D6A7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main Card */
+.mainContainer {
+  width: 420px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.mainContainer h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 22px;
+  color: #2e7d32;
+}
+
+/* Input section */
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+  color: #333;
+}
+
+.inputContainer input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.inputContainer input:focus {
+  border-color: #4CAF50;
+}
+
+/* Button */
+.btn {
+  margin: 20px 0;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #388E3C;
+}
+
+/* Output section */
+.outputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+.outputContainer input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  font-size: 14px;
+}
+
+/* Weight condition text */
+.info-text {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+}
+
+.weight-condition {
+  font-weight: bold;
+  color: #2e7d32;
+}

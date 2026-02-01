@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mainContainer">
+    <h1>Body Mass Index (BMI) Calculator</h1>
+    <div class="inputContainer">
+      Your Height (cm):
+      <input type="number" class="height" id="height" value="180" placeholder="Enter your height in cm">
+      Your Weight (kg):
+      <input type="number" class="weight" id="weight" value="50" placeholder="Enter your weight in kg">
+    </div>
+    <button class="btn">Compute BMI</button>
+    <div class="outputContainer">
+      Your BMI:
+      <input type="text" name="bmi" id="bmi" disabled>
+    </div>
+    <h4 class="info-text">Weight Condition: <span class="weight-condition"></span></h4>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
